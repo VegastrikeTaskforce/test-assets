@@ -1,0 +1,9 @@
+# Alles ignorieren
+*
+
+# Assets-Production und Inhalt erlauben
+!Assets-Production/
+!Assets-Production/**
+
+# Git-interne Dateien nicht ignorieren
+!.gitignore
